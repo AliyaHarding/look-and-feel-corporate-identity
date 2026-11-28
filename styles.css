@@ -504,7 +504,7 @@ main {
             clear: left;
             margin-bottom: 18px;
             padding: 10px 15px;
-            color: var(--color-neutral-light);
+            color: var(--dark-accent);
             font-size: 15px;
         }
 
